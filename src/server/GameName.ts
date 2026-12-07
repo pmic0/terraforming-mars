@@ -62,6 +62,14 @@ const firstWords = [
   {m: 'Kosmiczny', f: 'Kosmiczna', n: 'Kosmiczne'},
   {m: 'Resztkowy', f: 'Resztkowa', n: 'Resztkowe'},
   {m: 'Ulotny', f: 'Ulotna', n: 'Ulotne'},
+  {m: 'Krytyczny', f: 'Krytyczna', n: 'Krytyczne'},
+  {m: 'Lewy', f: 'Lewa', n: 'Lewe'},
+  {m: 'Prawy', f: 'Prawa', n: 'Prawe'},
+  {m: 'Lepki', f: 'Lepka', n: 'Lepkie'},
+  {m: 'Ostry', f: 'Ostra', n: 'Ostre'},
+  {m: 'Obłąkany', f: 'Obłąkana', n: 'Obłąkane'},
+  {m: 'Krwisty', f: 'Krwista', n: 'Krwiste'},
+  {m: 'Ziołowe', f: 'Ziołowa', n: 'Ziołowe'},
 ];
 
 const secondWords = [
@@ -90,6 +98,19 @@ const secondWords = [
   'Optyki',
   'Kwarcu',
   'Strumienia',
+  'Zioła',
+  'Nidhogga',
+  'Pepsona',
+  'Jopepa',
+  'Valentaina',
+  'Atrapy',
+  'Agnieszki',
+  'Khorne`a',
+  'Tzeentcha',
+  'Slaanesha',
+  'Nurgle`a',
+  'Mgły',
+  'Szczeliny',
 ];
 
 const thirdWords: Array<{word: string; gender: Gender}> = [
@@ -118,6 +139,15 @@ const thirdWords: Array<{word: string; gender: Gender}> = [
   {word: 'Ładunek', gender: 'm'},
   {word: 'Skok', gender: 'm'},
   {word: 'Sygnał', gender: 'm'},
+  {word: 'Atrapa', gender: 'f'},
+  {word: 'Zioło', gender: 'n'},
+  {word: 'Osnowa', gender: 'f'},
+  {word: 'Cień', gender: 'm'},
+  {word: 'Pęknięcie', gender: 'n'},
+  {word: 'Awaria', gender: 'f'},
+  {word: 'Powalenie', gender: 'n'},
+  {word: 'Upływ', gender: 'm'},
+  {word: 'Wpływ', gender: 'm'},
 ];
 
 export function generateGameName(rng: Random): string {
